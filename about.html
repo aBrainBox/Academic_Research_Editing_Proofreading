@@ -30,13 +30,17 @@
       <div class="container">
         <a class="navbar-brand-custom" href="index.html">
           <svg viewBox="0 0 24 24" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
           </svg>
           <span>Editora</span>
         </a>
         
         <div class="d-flex align-items-center gap-2 ms-auto ms-xl-0 order-xl-last theme-controls-wrapper">
           <!-- Theme and RTL Controls -->
+          <!-- CTA Button -->
+          <a href="contact.html" class="btn-premium btn-premium-primary d-none d-sm-inline-flex align-items-center px-3 py-2 me-2" style="font-size: 0.85rem; height: 38px; white-space: nowrap; text-decoration: none;">
+            Get a Quote
+          </a>
           <div class="theme-controls-inline d-flex gap-2">
             <button id="themeToggle" class="btn-control" aria-label="Toggle Theme">
               <i class="bi bi-sun-fill light-icon"></i>
@@ -71,71 +75,64 @@
 
   </header>
 
-  <!-- Banner Header -->
-  <section class="py-5" style="
-    padding-top: 140px !important;
-    padding-bottom: 80px !important;
-    position: relative;
-    background: url('assets/images/about-banner-bg.png') center center / cover no-repeat;
-    overflow: hidden;
-  ">
-    <!-- Dark overlay for readability -->
-    <div style="
-      position: absolute; inset: 0;
-      background: rgba(10, 25, 47, 0.65);
-      backdrop-filter: blur(1px);
-    "></div>
-
-    <div class="container py-5 text-center scroll-reveal revealed" style="position: relative; z-index: 1;">
-      <span class="section-subtitle" style="color: var(--accent-teal); opacity: 1;">Biography</span>
-      <h1 class="display-5 fw-bold mb-3" style="color: #ffffff;">Academic Experience &amp; Credentials</h1>
-      <p class="mx-auto mb-0" style="max-width: 600px; color: rgba(255,255,255,0.82); font-size: 1.05rem; line-height: 1.75;">
-        Providing scholarly editing with professional expertise. Learn about my academic background and consultant history.
-      </p>
-    </div>
-  </section>
-
-  <!-- About the Editor -->
-  <section class="py-5">
-    <div class="container py-5">
-      <div class="row align-items-center">
-        <div class="col-lg-6 text-start mb-5 mb-lg-0 scroll-reveal revealed">
-          <span class="section-subtitle">About the Editor</span>
-          <h2 class="section-title mb-4">I specialize in high-impact publication preparation.</h2>
-          <p class="lead-text mb-4">
-            My name is Dr. Claire Sinclair, and I am an independent academic editing consultant. Unlike large agencies that handle manuscripts as volume products, I review every manuscript individually. My goal is simple: to make your manuscript speak with clarity, precision, and academic authority.
+  <!-- Modern Asymmetric Hero Layout for Biography (Completely distinct from other pages) -->
+  <section class="editorial-hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 order-lg-last scroll-reveal">
+          <div class="asymmetric-portrait-box">
+            <div class="portrait-backdrop-shape"></div>
+            <div class="portrait-image-wrapper">
+              <img src="assets/images/about-editor.png" alt="Dr. Claire Sinclair - Academic Editor" class="img-fluid w-100" style="object-fit: cover; min-height: 420px;">
+            </div>
+            <div class="portrait-overlay-card">
+              <span class="text-teal d-block fw-bold mb-1" style="font-size: 0.8rem; text-transform: uppercase; color: var(--accent-teal);">Credentials</span>
+              <p class="m-0 text-main fw-semibold" style="font-size: 0.9rem; line-height: 1.4;">
+                Ph.D. from Columbia University. Formerly senior reviewer at Oxford Press.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7 text-start scroll-reveal">
+          <span class="section-subtitle">Biography</span>
+          <h1 class="display-4 fw-bold text-main mb-4" style="font-family: var(--font-serif);">
+            Dr. Claire Sinclair
+          </h1>
+          <p class="lead-text mb-4" style="font-size: 1.25rem; font-weight: 500; color: var(--text-main);">
+            I specialize in high-impact scholarly publication preparation and direct consulting.
           </p>
           <p class="text-muted mb-4">
-            I work directly with scholars to refine their research into polished, publication-ready manuscripts, ensuring their voices are heard and their arguments are clearly articulated.
+            Unlike large agencies that handle manuscripts as volume products, I review every manuscript individually. My goal is simple: to make your manuscript speak with clarity, precision, and academic authority. I work directly with scholars to refine their research into polished, publication-ready manuscripts, ensuring their voices are heard and their arguments are clearly articulated.
           </p>
-        </div>
-        <div class="col-lg-6 scroll-reveal revealed">
-          <img src="assets/images/about-editor.png" alt="Dr. Claire Sinclair - Academic Editor" class="img-fluid rounded shadow-sm w-100" style="object-fit: cover; min-height: 400px;">
+          <div class="d-flex gap-3">
+            <a href="#timeline" class="btn-premium btn-premium-primary">View Credentials <i class="bi bi-arrow-down"></i></a>
+            <a href="contact.html" class="btn-premium btn-premium-secondary">Contact Claire</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Expertise -->
-  <section class="py-5" style="background-color: var(--secondary-bg);">
-    <div class="container py-5 text-center scroll-reveal revealed">
+  <!-- Specialization Section (Alternating style) -->
+  <section class="py-5 bg-light-custom" style="background-color: var(--secondary-bg);">
+    <div class="container py-5 text-center scroll-reveal">
       <span class="section-subtitle">Areas of Specialization</span>
-      <h2 class="section-title mb-5">Expertise</h2>
+      <h2 class="section-title mb-5">Professional Expertise</h2>
       <div class="row g-4">
         <div class="col-md-4">
           <a href="services.html#journal" class="text-decoration-none">
             <div class="p-4 border rounded h-100 text-center shadow-sm card-hover" style="background-color: var(--card-bg);">
-              <i class="bi bi-journal-text text-main mb-3" style="font-size: 2rem;"></i>
+              <i class="bi bi-journal-text text-accent mb-3 d-inline-block" style="font-size: 2rem; color: var(--accent-blue);"></i>
               <h4 class="font-serif text-main">Journal Editing</h4>
-              <p class="text-muted small mb-0">Preparation for high-impact peer-reviewed journals.</p>
+              <p class="text-muted small mb-0">Preparation for high-impact peer-reviewed journals, maximizing peer approval.</p>
             </div>
           </a>
         </div>
         <div class="col-md-4">
           <a href="services.html#thesis" class="text-decoration-none">
             <div class="p-4 border rounded h-100 text-center shadow-sm card-hover" style="background-color: var(--card-bg);">
-              <i class="bi bi-book text-main mb-3" style="font-size: 2rem;"></i>
-              <h4 class="font-serif text-main">Thesis & Dissertations</h4>
+              <i class="bi bi-book text-accent mb-3 d-inline-block" style="font-size: 2rem; color: var(--accent-teal);"></i>
+              <h4 class="font-serif text-main">Thesis &amp; Dissertations</h4>
               <p class="text-muted small mb-0">Comprehensive structural and stylistic editing for PhD candidates.</p>
             </div>
           </a>
@@ -143,7 +140,7 @@
         <div class="col-md-4">
           <a href="services.html#grant" class="text-decoration-none">
             <div class="p-4 border rounded h-100 text-center shadow-sm card-hover" style="background-color: var(--card-bg);">
-              <i class="bi bi-file-earmark-check text-main mb-3" style="font-size: 2rem;"></i>
+              <i class="bi bi-file-earmark-check text-accent mb-3 d-inline-block" style="font-size: 2rem; color: var(--accent-gold);"></i>
               <h4 class="font-serif text-main">Grant Proposals</h4>
               <p class="text-muted small mb-0">Persuasive narrative refinement for academic funding applications.</p>
             </div>
@@ -153,44 +150,90 @@
     </div>
   </section>
 
-  <!-- Academic Background -->
-  <section class="py-5">
+  <!-- Educational Path (Dynamic Academic Timeline) -->
+  <section class="py-5" id="timeline">
     <div class="container py-5">
       <div class="row align-items-center">
-        <div class="col-lg-5 text-center text-lg-start mb-4 mb-lg-0 scroll-reveal revealed">
-          <span class="section-subtitle">Credentials</span>
-          <h2 class="section-title mb-4">Academic Background</h2>
-          <p class="lead-text mb-0">
-            A solid academic foundation ensuring deep understanding of scholarly standards and research methodologies.
+        <div class="col-lg-5 text-start mb-5 mb-lg-0 scroll-reveal">
+          <span class="section-subtitle">Academic Credentials</span>
+          <h2 class="section-title mb-4">Educational Background</h2>
+          <p class="lead-text mb-4">
+            A solid scholarly foundation ensuring deep understanding of university guidelines, research methodologies, and international publication standards.
           </p>
+          
+          <!-- Specialization Volume progress matrix -->
+          <div class="p-4 border rounded bg-light-custom mt-4 shadow-sm" style="background-color: var(--secondary-bg);">
+            <h5 class="text-main mb-3" style="font-family: var(--font-sans); font-weight: 600; font-size: 0.95rem;">Editing Volume by Discipline</h5>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between small text-muted mb-1">
+                <span>Humanities &amp; Literature</span>
+                <span>95%</span>
+              </div>
+              <div class="progress" style="height: 6px;">
+                <div class="progress-bar" style="width: 95%; background-color: var(--accent-teal);"></div>
+              </div>
+            </div>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between small text-muted mb-1">
+                <span>Social Sciences &amp; Econometrics</span>
+                <span>88%</span>
+              </div>
+              <div class="progress" style="height: 6px;">
+                <div class="progress-bar" style="width: 88%; background-color: var(--accent-blue);"></div>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between small text-muted mb-1">
+                <span>Life Sciences (Formatting &amp; Style)</span>
+                <span>78%</span>
+              </div>
+              <div class="progress" style="height: 6px;">
+                <div class="progress-bar" style="width: 78%; background-color: var(--accent-gold);"></div>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="col-lg-6 offset-lg-1 scroll-reveal revealed">
-          <div class="p-4 border rounded bg-light-custom" style="background-color: var(--secondary-bg);">
-            <div class="mb-4 text-start border-bottom pb-3">
-              <span class="small text-teal d-block fw-semibold mb-1" style="color: var(--accent-teal);">2009 - 2012</span>
-              <strong class="text-main">Ph.D. in English and Comparative Literature</strong>
-              <p class="small text-muted mb-0">Columbia University</p>
+        
+        <div class="col-lg-7 scroll-reveal">
+          <div class="timeline-credentials">
+            
+            <div class="timeline-credential-item">
+              <div class="timeline-credential-marker"></div>
+              <div class="timeline-credential-content">
+                <span class="small text-teal d-block fw-bold mb-1" style="color: var(--accent-teal);">2009 - 2012</span>
+                <h4 class="text-main mb-2" style="font-size: 1.15rem; font-family: var(--font-sans);">Ph.D. in English &amp; Comparative Literature</h4>
+                <p class="small text-muted mb-0">Columbia University &mdash; Specialized in rhetorical structures, narrative formats, and authorial mechanics.</p>
+              </div>
             </div>
-            <div class="mb-4 text-start border-bottom pb-3">
-              <span class="small text-teal d-block fw-semibold mb-1" style="color: var(--accent-teal);">2007 - 2009</span>
-              <strong class="text-main">M.A. in Literature</strong>
-              <p class="small text-muted mb-0">Columbia University</p>
+            
+            <div class="timeline-credential-item">
+              <div class="timeline-credential-marker"></div>
+              <div class="timeline-credential-content">
+                <span class="small text-teal d-block fw-bold mb-1" style="color: var(--accent-teal);">2007 - 2009</span>
+                <h4 class="text-main mb-2" style="font-size: 1.15rem; font-family: var(--font-sans);">M.A. in Literature</h4>
+                <p class="small text-muted mb-0">Columbia University &mdash; Focus on academic style guidelines and publication readiness criteria.</p>
+              </div>
             </div>
-            <div class="text-start">
-              <span class="small text-teal d-block fw-semibold mb-1" style="color: var(--accent-teal);">2003 - 2007</span>
-              <strong class="text-main">B.A. in English</strong>
-              <p class="small text-muted mb-0">University of Pennsylvania</p>
+            
+            <div class="timeline-credential-item">
+              <div class="timeline-credential-marker"></div>
+              <div class="timeline-credential-content">
+                <span class="small text-teal d-block fw-bold mb-1" style="color: var(--accent-teal);">2003 - 2007</span>
+                <h4 class="text-main mb-2" style="font-size: 1.15rem; font-family: var(--font-sans);">B.A. in English</h4>
+                <p class="small text-muted mb-0">University of Pennsylvania &mdash; Meticulous foundations in style guide compliance and copyediting.</p>
+              </div>
             </div>
+            
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Editing Philosophy -->
-  <section class="py-5" style="background-color: var(--secondary-bg);">
+  <!-- Editing Philosophy (Centered, clean) -->
+  <section class="py-5 bg-light-custom" style="background-color: var(--secondary-bg);">
     <div class="container py-5">
-      <div class="row justify-content-center text-center scroll-reveal revealed">
+      <div class="row justify-content-center text-center scroll-reveal">
         <div class="col-lg-8">
           <span class="section-subtitle">My Approach</span>
           <h2 class="section-title mb-4">Editing Philosophy</h2>
@@ -232,7 +275,7 @@
         <div class="col-lg-4 text-start">
           <a class="footer-logo text-decoration-none" href="index.html">
             <svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+              <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
             </svg>
             <span>Editora</span>
           </a>

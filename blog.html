@@ -30,13 +30,17 @@
       <div class="container">
         <a class="navbar-brand-custom" href="index.html">
           <svg viewBox="0 0 24 24" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
           </svg>
           <span>Editora</span>
         </a>
         
         <div class="d-flex align-items-center gap-2 ms-auto ms-xl-0 order-xl-last theme-controls-wrapper">
           <!-- Theme and RTL Controls -->
+          <!-- CTA Button -->
+          <a href="contact.html" class="btn-premium btn-premium-primary d-none d-sm-inline-flex align-items-center px-3 py-2 me-2" style="font-size: 0.85rem; height: 38px; white-space: nowrap; text-decoration: none;">
+            Get a Quote
+          </a>
           <div class="theme-controls-inline d-flex gap-2">
             <button id="themeToggle" class="btn-control" aria-label="Toggle Theme">
               <i class="bi bi-sun-fill light-icon"></i>
@@ -95,32 +99,76 @@
     </div>
   </section>
 
-  <!-- Featured Insight Section -->
+  <!-- Featured Insight & Trending Split Layout (Completely distinct from other pages) -->
   <section class="py-5 bg-light-custom" style="background-color: var(--secondary-bg);">
     <div class="container py-5">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6 scroll-reveal revealed">
-          <img src="assets/images/featured-blog-post.png" alt="Featured Research Post" class="img-fluid rounded shadow-sm w-100" style="object-fit: cover; min-height: 350px; border: 1px solid var(--border-color);">
+      <div class="row g-5">
+        
+        <!-- Featured Post (Left Column) -->
+        <div class="col-lg-8 scroll-reveal">
+          <div class="magazine-featured-card">
+            <img src="assets/images/featured-blog-post.png" alt="Featured Research Post" class="img-fluid w-100" style="object-fit: cover; max-height: 400px; border-bottom: 1px solid var(--border-color);">
+            <div class="magazine-featured-content text-start">
+              <span class="badge text-white px-3 py-2 rounded-pill mb-3" style="background-color: var(--accent-teal);">Featured Insight</span>
+              <h2 class="font-serif mb-3 text-main">Mastering Data Visualization in High-Impact Journals</h2>
+              <p class="lead-text mb-4">
+                Discover the crucial role that cleanly formatted graphs, clear tables, and precise captions play in securing peer-reviewer approval.
+              </p>
+              <a href="#" class="btn-premium btn-premium-primary">Read Featured Article <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
         </div>
-        <div class="col-lg-6 text-center text-lg-start scroll-reveal revealed">
-          <span class="badge text-white px-3 py-2 rounded-pill mb-3" style="background-color: var(--accent-teal);">Featured Insight</span>
-          <h2 class="section-title mb-4">Mastering Data Visualization in High-Impact Journals</h2>
-          <p class="lead-text mb-4 mx-auto mx-lg-0" style="max-width: 600px;">
-            Discover the crucial role that cleanly formatted graphs, clear tables, and precise captions play in securing peer-reviewer approval.
-          </p>
-          <a href="#" class="btn-premium btn-premium-primary d-inline-flex align-items-center gap-2">Read Featured Article <i class="bi bi-arrow-right"></i></a>
+
+        <!-- Trending Sidebar (Right Column) -->
+        <div class="col-lg-4 scroll-reveal">
+          <div class="p-4 border rounded dark-bg-custom text-start h-100 shadow-sm" style="background-color: var(--card-bg);">
+            <span class="section-subtitle">Most Read</span>
+            <h3 class="font-serif mb-4 text-main">Trending Guides</h3>
+            
+            <div class="mb-4 pb-3 border-bottom">
+              <span class="small text-teal d-block fw-semibold mb-1" style="color: var(--accent-teal);">#1 Academic Style</span>
+              <h5 class="text-main mb-1" style="font-family: var(--font-sans); font-size: 1rem;"><a href="#" class="text-decoration-none text-main">Active vs. Passive Voice in Science Papers</a></h5>
+              <p class="small text-muted mb-0">Learn when to use active phrasing for readability.</p>
+            </div>
+
+            <div class="mb-4 pb-3 border-bottom">
+              <span class="small text-teal d-block fw-semibold mb-1" style="color: var(--accent-teal);">#2 Citation Checklists</span>
+              <h5 class="text-main mb-1" style="font-family: var(--font-sans); font-size: 1rem;"><a href="#" class="text-decoration-none text-main">Chicago Style vs. APA Bibliography Rules</a></h5>
+              <p class="small text-muted mb-0">Demystifying index alignment and footnote patterns.</p>
+            </div>
+
+            <div>
+              <span class="small text-teal d-block fw-semibold mb-1" style="color: var(--accent-teal);">#3 Peer Response Letters</span>
+              <h5 class="text-main mb-1" style="font-family: var(--font-sans); font-size: 1rem;"><a href="#" class="text-decoration-none text-main">Writing Rejection-Defense Letters to Referees</a></h5>
+              <p class="small text-muted mb-0">How to handle referee critiques with academic authority.</p>
+            </div>
+          </div>
         </div>
+
       </div>
     </div>
   </section>
 
-  <!-- Blog List Section (3 Items, odd centering rule active on tablet) -->
+  <!-- Categorized Articles Grid Section with Filters -->
   <section class="py-5">
     <div class="container py-5">
-      <div class="card-grid-container grid-3-col-desktop scroll-reveal revealed">
+      <div class="text-center mb-4 scroll-reveal">
+        <span class="section-subtitle">Scholarly Articles</span>
+        <h2 class="section-title">Research Writing Guides</h2>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="blog-category-filter scroll-reveal">
+        <button class="blog-filter-btn active" data-category="all">All</button>
+        <button class="blog-filter-btn" data-category="writing">Writing Tips</button>
+        <button class="blog-filter-btn" data-category="publication">Publication Guidelines</button>
+        <button class="blog-filter-btn" data-category="guides">Academic Guides</button>
+      </div>
+
+      <div class="row g-4 scroll-reveal" id="blogGrid">
         
         <!-- Blog Card 1 -->
-        <div class="card-item">
+        <div class="col-lg-4 col-md-6 blog-card-item" data-category="writing">
           <div class="premium-card">
             <span class="section-subtitle text-start" style="font-size: 0.75rem;">Research Writing Tips</span>
             <div class="card-title-container">
@@ -136,7 +184,7 @@
         </div>
 
         <!-- Blog Card 2 -->
-        <div class="card-item">
+        <div class="col-lg-4 col-md-6 blog-card-item" data-category="publication">
           <div class="premium-card">
             <span class="section-subtitle text-start" style="font-size: 0.75rem;">Publication Guidelines</span>
             <div class="card-title-container">
@@ -151,8 +199,8 @@
           </div>
         </div>
 
-        <!-- Blog Card 3 (Centered on tablet views) -->
-        <div class="card-item">
+        <!-- Blog Card 3 -->
+        <div class="col-lg-4 col-md-6 blog-card-item" data-category="guides">
           <div class="premium-card">
             <span class="section-subtitle text-start" style="font-size: 0.75rem;">Academic Guides</span>
             <div class="card-title-container">
@@ -217,7 +265,7 @@
         <div class="col-lg-4 text-start">
           <a class="footer-logo text-decoration-none" href="index.html">
             <svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+              <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
             </svg>
             <span>Editora</span>
           </a>

@@ -42,13 +42,17 @@
       <div class="container">
         <a class="navbar-brand-custom" href="index.html">
           <svg viewBox="0 0 24 24" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
           </svg>
           <span>Editora</span>
         </a>
         
         <div class="d-flex align-items-center gap-2 ms-auto ms-xl-0 order-xl-last theme-controls-wrapper">
           <!-- Theme and RTL Controls -->
+          <!-- CTA Button -->
+          <a href="contact.html" class="btn-premium btn-premium-primary d-none d-sm-inline-flex align-items-center px-3 py-2 me-2" style="font-size: 0.85rem; height: 38px; white-space: nowrap; text-decoration: none;">
+            Get a Quote
+          </a>
           <div class="theme-controls-inline d-flex gap-2">
             <button id="themeToggle" class="btn-control" aria-label="Toggle Theme">
               <i class="bi bi-sun-fill light-icon"></i>
@@ -107,13 +111,85 @@
     </div>
   </section>
 
-  <!-- Pricing Cards -->
+  <!-- Interactive Rate Calculator & Pricing Cards (Completely distinct from other pages) -->
   <section class="py-5">
     <div class="container py-5">
-      <div class="card-grid-container grid-3-col-desktop scroll-reveal revealed">
+      
+      <!-- Live Cost Calculator Dashboard -->
+      <div class="pricing-calculator-card scroll-reveal">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 text-start">
+            <span class="section-subtitle">Instant Estimate</span>
+            <h3 class="font-serif mb-4 text-main">Manuscript Editing Cost Estimator</h3>
+            <p class="text-muted mb-4">
+              Drag the slider to adjust your estimated word count and choose your delivery priority.
+            </p>
+            
+            <div class="calc-slider-wrapper">
+              <div class="d-flex justify-content-between text-main fw-semibold mb-2">
+                <span>Manuscript Size:</span>
+                <span id="sliderWordCountDisplay">10,000 words</span>
+              </div>
+              <input type="range" id="sliderWordCount" class="range-slider-custom" min="1000" max="50000" step="500" value="10000">
+              <div class="d-flex justify-content-between text-muted small mt-1">
+                <span>1,000 words</span>
+                <span>25,000 words</span>
+                <span>50,000 words</span>
+              </div>
+            </div>
+
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="calc-option active" data-rate="0.04" data-type="Standard (7 Days)">
+                  <input type="radio" name="sliderPriority" value="0.04" class="calc-radio d-none" checked>
+                  <div class="calc-label text-start">
+                    <span class="d-block text-main">Standard</span>
+                    <span class="small text-muted">7 Days Turnaround</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="calc-option" data-rate="0.07" data-type="Express (3 Days)">
+                  <input type="radio" name="sliderPriority" value="0.07" class="calc-radio d-none">
+                  <div class="calc-label text-start">
+                    <span class="d-block text-main">Express</span>
+                    <span class="small text-muted">3 Days Turnaround</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="calc-option" data-rate="0.11" data-type="Premium (24 Hours)">
+                  <input type="radio" name="sliderPriority" value="0.11" class="calc-radio d-none">
+                  <div class="calc-label text-start">
+                    <span class="d-block text-main">Premium</span>
+                    <span class="small text-muted">24 Hr Turnaround</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-5 text-center">
+            <div class="p-4 border rounded bg-light-custom" style="background-color: var(--secondary-bg);">
+              <span class="text-muted small uppercase d-block mb-1">Estimated Cost</span>
+              <div class="calc-price-display my-2" id="sliderTotalCost">$400</div>
+              <p class="small text-muted mb-4" id="sliderEstimateBreakdown">Based on 10,000 words at $0.04/word (Standard 7 Days)</p>
+              <a href="contact.html" class="btn-premium btn-premium-primary w-100 justify-content-center">Secure Editing Space</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mb-5 scroll-reveal">
+        <span class="section-subtitle">Packages Overview</span>
+        <h2 class="section-title">Standard Service Packages</h2>
+      </div>
+
+      <!-- Redesigned Cards Deck -->
+      <div class="card-grid-container grid-3-col-desktop scroll-reveal">
         <!-- Package 1 -->
         <div class="card-item">
-          <div class="premium-card d-flex flex-column h-100">
+          <div class="premium-card d-flex flex-column h-100" style="background-color: var(--card-bg);">
             <span class="section-subtitle" style="font-size: 0.75rem;">Standard Turnaround</span>
             <div class="card-title-container">
               <h3>Basic Proofreading</h3>
@@ -131,9 +207,10 @@
           </div>
         </div>
         
-        <!-- Package 2 -->
+        <!-- Package 2 (Highlight Package with glowing border style) -->
         <div class="card-item">
-          <div class="premium-card d-flex flex-column h-100" style="border-color: var(--accent-blue);">
+          <div class="premium-card d-flex flex-column h-100" style="border: 2px solid var(--accent-blue); background-color: var(--card-bg); box-shadow: 0 15px 35px rgba(37, 99, 235, 0.15);">
+            <span class="badge text-white px-3 py-1 rounded-pill mb-2 align-self-center" style="background-color: var(--accent-blue); font-size: 0.75rem;">Most Popular</span>
             <span class="section-subtitle" style="font-size: 0.75rem;">Express Editing</span>
             <div class="card-title-container">
               <h3>Fast Research Improvement</h3>
@@ -153,7 +230,7 @@
         
         <!-- Package 3 -->
         <div class="card-item">
-          <div class="premium-card d-flex flex-column h-100">
+          <div class="premium-card d-flex flex-column h-100" style="background-color: var(--card-bg);">
             <span class="section-subtitle" style="font-size: 0.75rem;">Premium Support</span>
             <div class="card-title-container">
               <h3>Complete Publication Preparation</h3>
@@ -324,7 +401,7 @@
         <div class="col-lg-4 text-start">
           <a class="footer-logo text-decoration-none" href="index.html">
             <svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+              <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
             </svg>
             <span>Editora</span>
           </a>

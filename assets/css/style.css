@@ -523,8 +523,8 @@ h1, h2, h3, h4, h5, h6 {
   transition: transform 0.3s ease;
   margin-left: 0.2rem;
 }
-.premium-card a:hover {
-  color: var(--accent-blue) !important;
+.premium-card a:not(.btn-premium):hover {
+  color: var(--accent-blue);
 }
 .premium-card a:hover i {
   transform: translateX(5px);
@@ -1527,4 +1527,305 @@ html[dir="rtl"] .calc-radio {
   font-size: 1rem;
   margin-top: 2px;
   flex-shrink: 0;
+}
+
+/* =============================================
+   VISUALLY DISTINCT LAYOUT SYSTEM ARCHETYPES
+   ============================================= */
+
+/* Page Split/Grid Overlap Layouts */
+.editorial-hero {
+  padding: 160px 0 100px 0;
+  background: var(--primary-bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.asymmetric-portrait-box {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+.portrait-image-wrapper {
+  position: relative;
+  z-index: 2;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+.portrait-overlay-card {
+  position: absolute;
+  bottom: -30px;
+  right: -20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-teal);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: var(--card-shadow-hover);
+  z-index: 3;
+  max-width: 280px;
+}
+html[dir="rtl"] .portrait-overlay-card {
+  right: auto;
+  left: -20px;
+}
+.portrait-backdrop-shape {
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  width: 100%;
+  height: 100%;
+  border: 2px solid var(--border-color);
+  border-radius: 12px;
+  z-index: 1;
+}
+
+/* Elegant Timeline/Academic Pathway */
+.timeline-credentials {
+  position: relative;
+  padding: 30px 0;
+}
+.timeline-credentials::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 20px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--accent-teal), var(--accent-blue));
+}
+html[dir="rtl"] .timeline-credentials::before {
+  left: auto;
+  right: 20px;
+}
+.timeline-credential-item {
+  position: relative;
+  padding-left: 50px;
+  margin-bottom: 40px;
+}
+html[dir="rtl"] .timeline-credential-item {
+  padding-left: 0;
+  padding-right: 50px;
+}
+.timeline-credential-marker {
+  position: absolute;
+  left: 10px;
+  top: 5px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--card-bg);
+  border: 3px solid var(--accent-teal);
+  z-index: 2;
+  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.15);
+}
+html[dir="rtl"] .timeline-credential-marker {
+  left: auto;
+  right: 10px;
+}
+.timeline-credential-content {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: var(--card-shadow);
+  transition: var(--transition-smooth);
+}
+.timeline-credential-content:hover {
+  transform: translateX(5px);
+  border-color: var(--accent-teal);
+}
+html[dir="rtl"] .timeline-credential-content:hover {
+  transform: translateX(-5px);
+}
+
+/* Staggered Alternating Services Sections */
+.service-details-row {
+  margin-bottom: 80px;
+}
+.service-details-row:last-child {
+  margin-bottom: 0;
+}
+.service-visual-box {
+  background: var(--secondary-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+.service-accent-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.service-badge-thesis { background: rgba(37, 99, 235, 0.1); color: var(--accent-blue); }
+.service-badge-journal { background: rgba(15, 118, 110, 0.1); color: var(--accent-teal); }
+.service-badge-proof { background: rgba(184, 134, 11, 0.1); color: var(--accent-gold); }
+.service-badge-grant { background: rgba(139, 92, 246, 0.1); color: #8b5cf6; }
+
+/* Interactive Before/After Toggle Card for Case Studies */
+.case-toggle-wrapper {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.case-toggle-header {
+  background: var(--secondary-bg);
+  padding: 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.case-diff-container {
+  padding: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  flex-grow: 1;
+}
+.case-diff-raw {
+  background-color: rgba(239, 68, 68, 0.05);
+  border-left: 3px solid #EF4444;
+  padding: 1rem;
+  border-radius: 4px;
+}
+html[dir="rtl"] .case-diff-raw {
+  border-left: none;
+  border-right: 3px solid #EF4444;
+}
+.case-diff-refined {
+  background-color: rgba(16, 185, 129, 0.05);
+  border-left: 3px solid #10B981;
+  padding: 1rem;
+  border-radius: 4px;
+}
+html[dir="rtl"] .case-diff-refined {
+  border-left: none;
+  border-right: 3px solid #10B981;
+}
+
+/* Magazine Blog Layout */
+.magazine-featured-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow-hover);
+  transition: var(--transition-smooth);
+}
+.magazine-featured-card:hover {
+  transform: translateY(-5px);
+}
+.magazine-featured-content {
+  padding: 2.5rem;
+}
+.blog-category-filter {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+.blog-filter-btn {
+  padding: 6px 18px;
+  border-radius: 30px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: var(--transition-fast);
+}
+.blog-filter-btn:hover, .blog-filter-btn.active {
+  background: var(--accent-blue);
+  color: #fff;
+  border-color: var(--accent-blue);
+}
+
+/* Contact 50/50 Layout */
+.contact-split-hero {
+  background: var(--secondary-bg);
+  border-bottom: 1px solid var(--border-color);
+  padding: 120px 0 60px 0;
+}
+.contact-info-panel {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 3rem;
+  box-shadow: var(--card-shadow-hover);
+}
+.contact-info-panel h2, .contact-info-panel h3, .contact-info-panel h4 {
+  color: #ffffff;
+}
+.contact-info-panel .section-subtitle {
+  color: var(--accent-teal);
+}
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.contact-info-item i {
+  color: var(--accent-teal);
+  font-size: 1.5rem;
+}
+.faq-accordion-box {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: var(--card-shadow);
+}
+
+/* Rate Estimator Dashboard */
+.pricing-calculator-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: var(--card-shadow-hover);
+  margin-bottom: 3rem;
+}
+.calc-slider-wrapper {
+  margin: 2rem 0;
+}
+.range-slider-custom {
+  width: 100%;
+  height: 6px;
+  background: var(--border-color);
+  border-radius: 3px;
+  outline: none;
+  -webkit-appearance: none;
+}
+.range-slider-custom::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent-blue);
+  cursor: pointer;
+  box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.15);
+  transition: var(--transition-fast);
+}
+.range-slider-custom::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 10px rgba(37, 99, 235, 0.25);
 }

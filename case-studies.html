@@ -30,13 +30,17 @@
       <div class="container">
         <a class="navbar-brand-custom" href="index.html">
           <svg viewBox="0 0 24 24" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
           </svg>
           <span>Editora</span>
         </a>
         
         <div class="d-flex align-items-center gap-2 ms-auto ms-xl-0 order-xl-last theme-controls-wrapper">
           <!-- Theme and RTL Controls -->
+          <!-- CTA Button -->
+          <a href="contact.html" class="btn-premium btn-premium-primary d-none d-sm-inline-flex align-items-center px-3 py-2 me-2" style="font-size: 0.85rem; height: 38px; white-space: nowrap; text-decoration: none;">
+            Get a Quote
+          </a>
           <div class="theme-controls-inline d-flex gap-2">
             <button id="themeToggle" class="btn-control" aria-label="Toggle Theme">
               <i class="bi bi-sun-fill light-icon"></i>
@@ -95,85 +99,87 @@
     </div>
   </section>
 
-  <!-- Case Studies Content (3 Items total, odd centering rule active on tablet/1024px) -->
+  <!-- Interactive Case Studies Layout (Completely distinct from other pages) -->
   <section class="py-5">
     <div class="container py-5">
-      <div class="card-grid-container grid-3-col-desktop scroll-reveal revealed">
+      <div class="text-center mb-5 scroll-reveal">
+        <span class="section-subtitle">Scholarly Success</span>
+        <h2 class="section-title">Academic Case Studies</h2>
+        <p class="lead-text mx-auto" style="max-width: 600px;">
+          Explore real-world challenges, processes, and publication outcomes of manuscripts edited by Claire Sinclair. Click tabs to compare improvements.
+        </p>
+      </div>
+
+      <div class="row g-4 scroll-reveal">
         
         <!-- Case Study 1 -->
-        <div class="card-item">
-          <div class="premium-card">
-            <span class="section-subtitle" style="font-size: 0.75rem;">Medicine & Life Sciences</span>
-            <div class="card-title-container">
-              <h3>Improved manuscript clarity for international journal submission</h3>
+        <div class="col-lg-4 col-md-6">
+          <div class="case-toggle-wrapper">
+            <div class="case-toggle-header">
+              <span class="badge text-white px-2 py-1 rounded-pill" style="background-color: var(--accent-blue); font-size: 0.75rem;">Medicine &amp; Life Sciences</span>
+              <div class="d-flex gap-1">
+                <button class="btn btn-sm py-0 px-2 case-tab active" data-case="1" data-type="raw" style="font-size: 0.75rem; border: 1px solid var(--border-color); background: transparent; color: var(--text-main);">Raw</button>
+                <button class="btn btn-sm py-0 px-2 case-tab" data-case="1" data-type="refined" style="font-size: 0.75rem; border: 1px solid var(--border-color); background: transparent; color: var(--text-main);">Refined</button>
+              </div>
             </div>
-            <div class="mb-4 text-start">
-              <strong class="text-main d-block mb-1" style="font-size: 0.95rem;"><i class="bi bi-exclamation-triangle text-danger"></i> Challenge:</strong>
-              <p class="small text-muted mb-3">
-                ESL researchers' manuscript lacked coherent syntax flow and structure, resulting in initial editorial rejection.
-              </p>
-              
-              <strong class="text-main d-block mb-1" style="font-size: 0.95rem;"><i class="bi bi-gear-fill text-primary"></i> Process:</strong>
-              <p class="small text-muted mb-3">
-                Completed structural edit, refined academic tone, resolved vocabulary conflicts, and polished bibliography list.
-              </p>
-              
-              <strong class="text-main d-block mb-1" style="font-size: 0.95rem;"><i class="bi bi-check-circle-fill text-success"></i> Outcome:</strong>
-              <p class="small text-muted mb-0">
-                Published successfully in the Lancet Journal with praise from peer reviewers on English readability.
-              </p>
+            <div class="case-diff-container text-start">
+              <div id="case-1-text" class="case-text-block">
+                <div class="case-diff-raw">
+                  The patient showed <span class="text-danger fw-semibold">a quick decrease in symptoms</span> after taking the drug <span class="text-danger fw-semibold">which we got from our chemical process</span>.
+                </div>
+              </div>
+              <hr class="my-3">
+              <div class="small">
+                <strong>Outcome:</strong> Published successfully in <em>The Lancet</em>. Peer reviewers praised the English readability and concise scientific terminology.
+              </div>
             </div>
           </div>
         </div>
 
         <!-- Case Study 2 -->
-        <div class="card-item">
-          <div class="premium-card">
-            <span class="section-subtitle" style="font-size: 0.75rem;">Engineering & Computer Science</span>
-            <div class="card-title-container">
-              <h3>Refined grant proposal narrative for engineering research council</h3>
+        <div class="col-lg-4 col-md-6">
+          <div class="case-toggle-wrapper">
+            <div class="case-toggle-header">
+              <span class="badge text-white px-2 py-1 rounded-pill" style="background-color: var(--accent-teal); font-size: 0.75rem;">Engineering &amp; CS</span>
+              <div class="d-flex gap-1">
+                <button class="btn btn-sm py-0 px-2 case-tab active" data-case="2" data-type="raw" style="font-size: 0.75rem; border: 1px solid var(--border-color); background: transparent; color: var(--text-main);">Raw</button>
+                <button class="btn btn-sm py-0 px-2 case-tab" data-case="2" data-type="refined" style="font-size: 0.75rem; border: 1px solid var(--border-color); background: transparent; color: var(--text-main);">Refined</button>
+              </div>
             </div>
-            <div class="mb-4 text-start">
-              <strong class="text-main d-block mb-1" style="font-size: 0.95rem;"><i class="bi bi-exclamation-triangle text-danger"></i> Challenge:</strong>
-              <p class="small text-muted mb-3">
-                A highly technical machine learning proposal lacked clear "broader impacts" explanation for multi-disciplinary panel.
-              </p>
-              
-              <strong class="text-main d-block mb-1" style="font-size: 0.95rem;"><i class="bi bi-gear-fill text-primary"></i> Process:</strong>
-              <p class="small text-muted mb-3">
-                Edited introduction narrative to emphasize social importance; restructured timelines and budgets details.
-              </p>
-              
-              <strong class="text-main d-block mb-1" style="font-size: 0.95rem;"><i class="bi bi-check-circle-fill text-success"></i> Outcome:</strong>
-              <p class="small text-muted mb-0">
-                Awarded full research council funding of $1.2M with panel score of 9.8/10.
-              </p>
+            <div class="case-diff-container text-start">
+              <div id="case-2-text" class="case-text-block">
+                <div class="case-diff-raw">
+                  The machine learning algorithm <span class="text-danger fw-semibold">got really good results</span> on the data, <span class="text-danger fw-semibold">even though the data was very messy and had lots of errors</span>.
+                </div>
+              </div>
+              <hr class="my-3">
+              <div class="small">
+                <strong>Outcome:</strong> Awarded full engineering research council funding of $1.2M with a panel score of 9.8/10.
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- Case Study 3 (Centered in tablet viewport) -->
-        <div class="card-item">
-          <div class="premium-card">
-            <span class="section-subtitle" style="font-size: 0.75rem;">Social Sciences & Econometrics</span>
-            <div class="card-title-container">
-              <h3>Dissertation structuring support for a PhD candidate</h3>
+        <!-- Case Study 3 -->
+        <div class="col-lg-4 col-md-12">
+          <div class="case-toggle-wrapper">
+            <div class="case-toggle-header">
+              <span class="badge text-white px-2 py-1 rounded-pill" style="background-color: var(--accent-gold); font-size: 0.75rem;">Social Sciences &amp; Econ</span>
+              <div class="d-flex gap-1">
+                <button class="btn btn-sm py-0 px-2 case-tab active" data-case="3" data-type="raw" style="font-size: 0.75rem; border: 1px solid var(--border-color); background: transparent; color: var(--text-main);">Raw</button>
+                <button class="btn btn-sm py-0 px-2 case-tab" data-case="3" data-type="refined" style="font-size: 0.75rem; border: 1px solid var(--border-color); background: transparent; color: var(--text-main);">Refined</button>
+              </div>
             </div>
-            <div class="mb-4 text-start">
-              <strong class="text-main d-block mb-1" style="font-size: 0.95rem;"><i class="bi bi-exclamation-triangle text-danger"></i> Challenge:</strong>
-              <p class="small text-muted mb-3">
-                A 350-page thesis draft exceeded word count limits with inconsistent citation styles across 6 chapters.
-              </p>
-              
-              <strong class="text-main d-block mb-1" style="font-size: 0.95rem;"><i class="bi bi-gear-fill text-primary"></i> Process:</strong>
-              <p class="small text-muted mb-3">
-                Performed copyediting, resolved word count surplus by 15%, standardized Chicago Style across tables and notes.
-              </p>
-              
-              <strong class="text-main d-block mb-1" style="font-size: 0.95rem;"><i class="bi bi-check-circle-fill text-success"></i> Outcome:</strong>
-              <p class="small text-muted mb-0">
-                Dissertation defended successfully with honors. Candidate is now an Assistant Professor.
-              </p>
+            <div class="case-diff-container text-start">
+              <div id="case-3-text" class="case-text-block">
+                <div class="case-diff-raw">
+                  We wanted to look at <span class="text-danger fw-semibold">how the economy changes when taxes go up</span>, <span class="text-danger fw-semibold">so we did statistical math on the numbers</span>.
+                </div>
+              </div>
+              <hr class="my-3">
+              <div class="small">
+                <strong>Outcome:</strong> Dissertation defended successfully with honors. Candidate is now an Assistant Professor at a major research university.
+              </div>
             </div>
           </div>
         </div>
@@ -264,7 +270,7 @@
         <div class="col-lg-4 text-start">
           <a class="footer-logo text-decoration-none" href="index.html">
             <svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+              <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
             </svg>
             <span>Editora</span>
           </a>

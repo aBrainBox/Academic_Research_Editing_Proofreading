@@ -30,13 +30,17 @@
       <div class="container">
         <a class="navbar-brand-custom" href="index.html">
           <svg viewBox="0 0 24 24" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
           </svg>
           <span>Editora</span>
         </a>
         
         <div class="d-flex align-items-center gap-2 ms-auto ms-xl-0 order-xl-last theme-controls-wrapper">
           <!-- Theme and RTL Controls -->
+          <!-- CTA Button -->
+          <a href="contact.html" class="btn-premium btn-premium-primary d-none d-sm-inline-flex align-items-center px-3 py-2 me-2" style="font-size: 0.85rem; height: 38px; white-space: nowrap; text-decoration: none;">
+            Get a Quote
+          </a>
           <div class="theme-controls-inline d-flex gap-2">
             <button id="themeToggle" class="btn-control" aria-label="Toggle Theme">
               <i class="bi bi-sun-fill light-icon"></i>
@@ -95,62 +99,60 @@
     </div>
   </section>
 
-  <!-- Contact & Form Section -->
-  <section class="py-5">
+  <!-- Contact & Form Section (Completely distinct 50/50 layout) -->
+  <section class="py-5 bg-light-custom" style="background-color: var(--secondary-bg);">
     <div class="container py-5">
-      <div class="row g-5">
+      <div class="row g-5 align-items-stretch">
         
-        <!-- Contact Details Column (Ensuring content starts from same offset with equal spacing in LTR/RTL) -->
-        <div class="col-lg-4 scroll-reveal revealed">
-          <span class="section-subtitle text-center text-lg-start mb-3 d-block">Consultation Desk</span>
-          <h2 class="font-serif mb-4 text-center text-lg-start text-main">Contact Details</h2>
-          
-          <div class="row g-4">
-            <div class="col-12">
-              <div class="contact-detail-card">
-                <div class="icon-box"><i class="bi bi-envelope"></i></div>
-                <h5>Secure E-Mail</h5>
-                <p class="text-break m-0">inquire@academiceditingconsultant.com</p>
+        <!-- Contact Details Left Panel -->
+        <div class="col-lg-5 scroll-reveal">
+          <div class="contact-info-panel h-100 d-flex flex-column justify-content-between">
+            <div>
+              <span class="section-subtitle">Secure Inquiry</span>
+              <h2 class="font-serif mb-4 text-white">Consultation Desk</h2>
+              <p class="text-white-50 mb-5" style="line-height: 1.7;">
+                Provide details about your paper, timeline and target journal parameters to request a direct consulting review. All submissions are protected by a secure encryption and strict NDA.
+              </p>
+              
+              <div class="contact-info-item">
+                <i class="bi bi-envelope-fill"></i>
+                <div class="text-start">
+                  <h5 class="text-white mb-1" style="font-family: var(--font-sans); font-size: 1rem;">Direct Email</h5>
+                  <p class="text-white-50 small m-0 text-break">inquire@academiceditingconsultant.com</p>
+                </div>
+              </div>
+              
+              <div class="contact-info-item">
+                <i class="bi bi-clock-fill"></i>
+                <div class="text-start">
+                  <h5 class="text-white mb-1" style="font-family: var(--font-sans); font-size: 1rem;">Response Hours</h5>
+                  <p class="text-white-50 small m-0">Monday - Friday: 08:00 - 18:00 EST<br>Direct replies within 24 hours.</p>
+                </div>
+              </div>
+              
+              <div class="contact-info-item">
+                <i class="bi bi-shield-lock-fill"></i>
+                <div class="text-start">
+                  <h5 class="text-white mb-1" style="font-family: var(--font-sans); font-size: 1rem;">NDA &amp; Privacy Guarantee</h5>
+                  <p class="text-white-50 small m-0">Your research data is protected by 256-bit SSL encryption. We sign strict NDAs before reading.</p>
+                </div>
               </div>
             </div>
             
-            <div class="col-12">
-              <div class="contact-detail-card">
-                <div class="icon-box"><i class="bi bi-clock"></i></div>
-                <h5>Response Hours</h5>
-                <p>Monday - Friday: 08:00 - 18:00 EST<br>Replies within 24 hours.</p>
+            <div class="pt-4 border-top border-secondary">
+              <p class="text-white-50 small mb-2 text-start">Connect professionally:</p>
+              <div class="d-flex gap-3">
+                <a href="#" aria-label="LinkedIn" class="contact-social-btn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Twitter" class="contact-social-btn"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" aria-label="Facebook" class="contact-social-btn"><i class="bi bi-facebook"></i></a>
               </div>
-            </div>
-            
-            <div class="col-12">
-              <div class="contact-detail-card">
-                <div class="icon-box"><i class="bi bi-shield-check"></i></div>
-                <h5>Confidentiality Guarantee</h5>
-                <p>All uploads are covered by full manuscript NDAs.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Social Media Icons -->
-          <div class="mt-4 text-center">
-            <p class="text-muted small mb-3">Follow us on social media</p>
-            <div class="d-flex gap-3 justify-content-center">
-              <a href="#" aria-label="LinkedIn" class="contact-social-btn">
-                <i class="bi bi-linkedin"></i>
-              </a>
-              <a href="#" aria-label="Twitter / X" class="contact-social-btn">
-                <i class="bi bi-twitter-x"></i>
-              </a>
-              <a href="#" aria-label="Facebook" class="contact-social-btn">
-                <i class="bi bi-facebook"></i>
-              </a>
             </div>
           </div>
         </div>
 
-        <!-- Consultation Form Column -->
-        <div class="col-lg-8 scroll-reveal revealed">
-          <div class="p-4 border rounded" style="background-color: var(--card-bg);">
+        <!-- Consultation Form Right Panel -->
+        <div class="col-lg-7 scroll-reveal">
+          <div class="p-5 border rounded h-100 shadow-sm" style="background-color: var(--card-bg);">
             <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Thank you! Your manuscript details have been uploaded securely. Dr. Claire Sinclair will reply via email within 24 hours.');">
               
               <div class="row">
@@ -173,7 +175,7 @@
                 <div class="col-md-6">
                   <div class="premium-form-group">
                     <input type="text" id="field" class="premium-input" placeholder=" " required>
-                    <label for="field" class="premium-label">Academic Field (e.g. Econometrics)</label>
+                    <label for="field" class="premium-label">Academic Field (e.g. Chemistry)</label>
                   </div>
                 </div>
                 
@@ -181,7 +183,7 @@
                   <div class="premium-form-group">
                     <select id="docType" class="premium-input" required>
                       <option value="" disabled selected>Document Type</option>
-                      <option value="thesis">Thesis & Dissertation</option>
+                      <option value="thesis">Thesis &amp; Dissertation</option>
                       <option value="journal">Journal Article Draft</option>
                       <option value="grant">Grant Proposal</option>
                       <option value="formatting">Formatting Only</option>
@@ -207,28 +209,88 @@
               </div>
 
               <div class="premium-form-group">
-                <textarea id="message" class="premium-input" rows="4" placeholder=" " required></textarea>
-                <label for="message" class="premium-label">Describe your paper goals and target journal/university styling guidelines...</label>
+                <textarea id="message" class="premium-input" rows="3" placeholder=" " required></textarea>
+                <label for="message" class="premium-label">Describe your paper goals and style formatting preferences...</label>
               </div>
 
-              <!-- Drag and Drop upload placeholder -->
-              <div class="mb-4">
-                <label class="form-label text-main fw-semibold mb-2">Upload Draft Manuscript (Secure):</label>
+              <!-- Drag and Drop upload zone -->
+              <div class="mb-4 text-start">
+                <label class="form-label text-main fw-semibold mb-2" style="font-size: 0.95rem;">Upload Draft Manuscript (Secure):</label>
                 <div id="uploadZone" class="upload-zone">
                   <i class="bi bi-cloud-arrow-up text-accent" style="font-size: 2.25rem; color: var(--accent-blue);"></i>
-                  <p class="mt-2 mb-1 text-main fw-semibold">Drag & drop your manuscript file here</p>
+                  <p class="mt-2 mb-1 text-main fw-semibold">Drag &amp; drop your manuscript file here</p>
                   <span class="text-muted small">Supported files: .docx, .pdf, .tex (Max 25MB)</span>
                   <input type="file" id="fileUpload" class="d-none">
                 </div>
               </div>
 
               <button type="submit" class="btn-premium btn-premium-primary w-100 justify-content-center">
-                Submit Consultation Request & Upload File <i class="bi bi-send-fill"></i>
+                Submit Consultation Request &amp; Upload <i class="bi bi-send-fill"></i>
               </button>
             </form>
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (FAQ Accordion at the bottom) -->
+  <section class="py-5 border-top">
+    <div class="container py-5">
+      <div class="text-center mb-5 scroll-reveal">
+        <span class="section-subtitle">Frequently Asked Questions</span>
+        <h2 class="section-title">Inquiry FAQ</h2>
+        <p class="lead-text mx-auto" style="max-width: 600px;">
+          Find quick answers regarding file types, NDAs, turnarounds, and consultation payments.
+        </p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8 scroll-reveal">
+          <div class="accordion faq-accordion-box text-start" id="faqAccordion">
+            
+            <div class="accordion-item border-0 mb-3" style="background-color: var(--secondary-bg); border-radius: 8px;">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold text-main" style="background-color: transparent; border-radius: 8px;" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  How does the secure file NDA work?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  All manuscripts uploaded through this form are immediately encrypted. We sign a mutual non-disclosure agreement (NDA) before initiating structural editing reviews, ensuring your intellectual property remains fully secure.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-3" style="background-color: var(--secondary-bg); border-radius: 8px;">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold text-main" style="background-color: transparent; border-radius: 8px;" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  What file formats are accepted?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  We accept Microsoft Word (.docx), PDF files, and LaTeX source archives (.tex). Tracked changes are delivered in Word format, and LaTeX files will receive commented code overlays.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0" style="background-color: var(--secondary-bg); border-radius: 8px;">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold text-main" style="background-color: transparent; border-radius: 8px;" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  Can you meet short deadlines?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  Yes. Our Express Editing support package has turnaround options as fast as 24 hours, depending on word count complexity. Please choose the appropriate priority status on the request form.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -252,7 +314,7 @@
         <div class="col-lg-4 text-start">
           <a class="footer-logo text-decoration-none" href="index.html">
             <svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+              <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
             </svg>
             <span>Editora</span>
           </a>

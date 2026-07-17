@@ -56,13 +56,17 @@
       <div class="container">
         <a class="navbar-brand-custom" href="index.html">
           <svg viewBox="0 0 24 24" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
           </svg>
           <span>Editora</span>
         </a>
         
         <div class="d-flex align-items-center gap-2 ms-auto ms-xl-0 order-xl-last theme-controls-wrapper">
           <!-- Theme and RTL Controls -->
+          <!-- CTA Button -->
+          <a href="contact.html" class="btn-premium btn-premium-primary d-none d-sm-inline-flex align-items-center px-3 py-2 me-2" style="font-size: 0.85rem; height: 38px; white-space: nowrap; text-decoration: none;">
+            Get a Quote
+          </a>
           <div class="theme-controls-inline d-flex gap-2">
             <button id="themeToggle" class="btn-control" aria-label="Toggle Theme">
               <i class="bi bi-sun-fill light-icon"></i>
@@ -126,8 +130,22 @@
           </div>
         </div>
         
-        <div class="col-lg-5 scroll-reveal revealed mt-5 mt-lg-0">
-          <img src="assets/hero_illustration.png" alt="Academic Research Editing" class="img-fluid rounded shadow" style="max-width: 100%; height: auto;">
+        <div class="col-lg-5 scroll-reveal mt-5 mt-lg-0">
+          <div class="asymmetric-portrait-box">
+            <div class="portrait-backdrop-shape" style="border-color: var(--accent-blue);"></div>
+            <div class="portrait-image-wrapper">
+              <img src="assets/hero_illustration.png" alt="Academic Research Editing" class="img-fluid w-100 shadow" style="border-radius: 12px;">
+            </div>
+            <div class="portrait-overlay-card" style="border-left-color: var(--accent-blue); bottom: -15px; right: -15px;">
+              <span class="text-primary d-block fw-bold mb-1" style="font-size: 0.8rem; text-transform: uppercase; color: var(--accent-blue);">Success Rate</span>
+              <p class="m-0 text-main fw-bold" style="font-size: 1.4rem; line-height: 1.2;">
+                98%
+              </p>
+              <p class="m-0 text-muted small">
+                Journal Acceptance Post-Edit
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -576,7 +594,7 @@
         <div class="col-lg-4 text-start">
           <a class="footer-logo text-decoration-none" href="index.html">
             <svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+              <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
             </svg>
             <span>Editora</span>
           </a>

@@ -216,7 +216,7 @@ document.addEventListener("DOMContentLoaded", () => {
             pingElement.style.animation = "ping-wave 2s infinite ease-out";
           }
           matchResult.innerHTML = `
-            <div class="p-3 border rounded bg-white dark-bg-custom text-start">
+            <div class="p-3 border rounded dark-bg-custom text-start">
               <span class="d-block text-success fw-semibold mb-1"><i class="bi bi-patch-check-fill"></i> Perfect Editor Match Found!</span>
               <strong class="text-dark-custom" style="font-size: 0.95rem;">${expertMatches[selectedField]}</strong>
               <p class="text-muted small mt-2 mb-0">This specialist has edited 70+ papers in this exact discipline with a 100% acceptance rate.</p>
@@ -442,6 +442,116 @@ document.addEventListener("DOMContentLoaded", () => {
     
     // Trigger initial pricing calculation
     calculatePrice();
+  }
+
+  // --- Case Studies Page: Interactive Before/After Toggler ---
+  const caseTabs = document.querySelectorAll(".case-tab");
+  const caseComparisons = {
+    "1": {
+      raw: `<div class="case-diff-raw">The patient showed <span class="text-danger fw-semibold">a quick decrease in symptoms</span> after taking the drug <span class="text-danger fw-semibold">which we got from our chemical process</span>.</div>`,
+      refined: `<div class="case-diff-refined">The patient exhibited rapid symptom alleviation following administration of the synthesized pharmacological agent.</div>`
+    },
+    "2": {
+      raw: `<div class="case-diff-raw">The machine learning algorithm <span class="text-danger fw-semibold">got really good results</span> on the data, <span class="text-danger fw-semibold">even though the data was very messy and had lots of errors</span>.</div>`,
+      refined: `<div class="case-diff-refined">The machine learning algorithm achieved optimal performance convergence, demonstrating robust generalization despite high variance and noise in the training set.</div>`
+    },
+    "3": {
+      raw: `<div class="case-diff-raw">We wanted to look at <span class="text-danger fw-semibold">how the economy changes when taxes go up</span>, <span class="text-danger fw-semibold">so we did statistical math on the numbers</span>.</div>`,
+      refined: `<div class="case-diff-refined">We analyzed the macroeconomic elasticity of taxation policy changes, executing rigorous econometric regression models on longitudinal data.</div>`
+    }
+  };
+
+  caseTabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+      const caseId = tab.getAttribute("data-case");
+      const type = tab.getAttribute("data-type");
+      
+      // Update active state of buttons in the same case toggle header
+      const parentHeader = tab.closest(".case-toggle-header");
+      if (parentHeader) {
+        parentHeader.querySelectorAll(".case-tab").forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+      }
+      
+      // Swap content
+      const contentBox = document.getElementById(`case-${caseId}-text`);
+      if (contentBox && caseComparisons[caseId] && caseComparisons[caseId][type]) {
+        contentBox.innerHTML = caseComparisons[caseId][type];
+      }
+    });
+  });
+
+  // --- Blog Page: Category Filter ---
+  const filterBtns = document.querySelectorAll(".blog-filter-btn");
+  const blogCards = document.querySelectorAll(".blog-card-item");
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      filterBtns.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      
+      const category = btn.getAttribute("data-category");
+      
+      blogCards.forEach(card => {
+        if (category === "all" || card.getAttribute("data-category") === category) {
+          card.style.display = "block";
+          // Add a subtle fade animation
+          card.style.opacity = "0";
+          setTimeout(() => { card.style.opacity = "1"; card.style.transition = "opacity 0.4s ease"; }, 10);
+        } else {
+          card.style.display = "none";
+        }
+      });
+    });
+  });
+
+  // --- Pricing Page: Dynamic Cost Calculator & Range Slider ---
+  const sliderWordCount = document.getElementById("sliderWordCount");
+  const sliderWordCountDisplay = document.getElementById("sliderWordCountDisplay");
+  const sliderTotalCost = document.getElementById("sliderTotalCost");
+  const sliderEstimateBreakdown = document.getElementById("sliderEstimateBreakdown");
+  const calcOptionsContainer = document.querySelectorAll(".calc-option[data-rate]");
+
+  if (sliderWordCount && sliderTotalCost) {
+    let currentRate = 0.04;
+    let currentType = "Standard (7 Days)";
+    
+    // Setup option clicks
+    calcOptionsContainer.forEach(opt => {
+      opt.addEventListener("click", () => {
+        calcOptionsContainer.forEach(o => o.classList.remove("active"));
+        opt.classList.add("active");
+        
+        currentRate = parseFloat(opt.getAttribute("data-rate"));
+        currentType = opt.getAttribute("data-type");
+        
+        const radio = opt.querySelector("input[type='radio']");
+        if (radio) radio.checked = true;
+        
+        updateSliderCost();
+      });
+    });
+
+    // Setup range slider input change
+    sliderWordCount.addEventListener("input", updateSliderCost);
+
+    function updateSliderCost() {
+      const words = parseInt(sliderWordCount.value, 10);
+      
+      if (sliderWordCountDisplay) {
+        sliderWordCountDisplay.textContent = `${words.toLocaleString()} words`;
+      }
+      
+      const cost = Math.round(words * currentRate);
+      sliderTotalCost.textContent = `$${cost.toLocaleString()}`;
+      
+      if (sliderEstimateBreakdown) {
+        sliderEstimateBreakdown.textContent = `Based on ${words.toLocaleString()} words at $${currentRate}/word (${currentType})`;
+      }
+    }
+    
+    // Initial cost check
+    updateSliderCost();
   }
 });
 

@@ -30,13 +30,17 @@
       <div class="container">
         <a class="navbar-brand-custom" href="index.html">
           <svg viewBox="0 0 24 24" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
           </svg>
           <span>Editora</span>
         </a>
         
         <div class="d-flex align-items-center gap-2 ms-auto ms-xl-0 order-xl-last theme-controls-wrapper">
           <!-- Theme and RTL Controls -->
+          <!-- CTA Button -->
+          <a href="contact.html" class="btn-premium btn-premium-primary d-none d-sm-inline-flex align-items-center px-3 py-2 me-2" style="font-size: 0.85rem; height: 38px; white-space: nowrap; text-decoration: none;">
+            Get a Quote
+          </a>
           <div class="theme-controls-inline d-flex gap-2">
             <button id="themeToggle" class="btn-control" aria-label="Toggle Theme">
               <i class="bi bi-sun-fill light-icon"></i>
@@ -95,78 +99,160 @@
     </div>
   </section>
 
-  <!-- Service List Container (7 Items total, odd centering rule active on tablet) -->
+  <!-- Alternating Service Details Layout (Completely distinct from other pages) -->
   <section class="py-5">
     <div class="container py-5">
-      <div class="card-grid-container grid-3-col-desktop scroll-reveal revealed">
-        
-        <!-- Service Card 1 -->
-        <div class="card-item" id="thesis">
-          <div class="premium-card">
-            <div class="card-icon-box">
-              <i class="bi bi-book-half"></i>
-            </div>
-            <div class="card-title-container">
-              <h3>Thesis & Dissertation Editing</h3>
-            </div>
-            <p class="text-muted text-start mb-4 flex-grow-1" style="font-size: 0.95rem;">
+      <div class="text-center mb-5 scroll-reveal">
+        <span class="section-subtitle">Scope of Practice</span>
+        <h2 class="section-title">Academic Editing Services</h2>
+        <p class="lead-text mx-auto" style="max-width: 650px;">
+          Providing precision, field-specific review, and meticulous formatting to ensure your manuscript meets peer-review requirements.
+        </p>
+      </div>
+
+      <!-- Service 1: Thesis & Dissertation Editing -->
+      <div class="row align-items-center g-5 service-details-row scroll-reveal" id="thesis">
+        <div class="col-lg-6">
+          <div class="text-start">
+            <span class="service-accent-badge service-badge-thesis">Postgraduate Support</span>
+            <h3 class="font-serif mb-3 text-main">Thesis &amp; Dissertation Editing</h3>
+            <p class="lead-text mb-4" style="font-size: 1.05rem;">
               Complete flow and structural audit for postgraduates, structured exactly to university guidelines. Focuses on research logical hierarchies.
             </p>
-            <a href="contact.html?service=thesis" class="btn-premium btn-premium-primary justify-content-center">Book This Service</a>
+            <ul class="premium-check-list mb-4 text-start">
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">University layout and formatting compliance check</div>
+              </li>
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Chapter-by-chapter logical progression review</div>
+              </li>
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Meticulous bibliography and citation matching</div>
+              </li>
+            </ul>
+            <a href="contact.html?service=thesis" class="btn-premium btn-premium-primary">Book Thesis Service <i class="bi bi-chevron-right"></i></a>
           </div>
         </div>
+        <div class="col-lg-6">
+          <img src="assets/images/service-thesis.png" alt="Thesis &amp; Dissertation Editing" class="img-fluid rounded shadow-sm w-100" style="object-fit: cover; max-height: 380px; border: 1px solid var(--border-color);">
+        </div>
+      </div>
 
-        <!-- Service Card 2 -->
-        <div class="card-item" id="journal">
-          <div class="premium-card">
-            <div class="card-icon-box">
-              <i class="bi bi-journal-bookmark-fill"></i>
-            </div>
-            <div class="card-title-container">
-              <h3>Journal Article Editing</h3>
-            </div>
-            <p class="text-muted text-start mb-4 flex-grow-1" style="font-size: 0.95rem;">
+      <!-- Service 2: Journal Article Editing -->
+      <div class="row align-items-center g-5 service-details-row scroll-reveal" id="journal">
+        <div class="col-lg-6 order-lg-last">
+          <div class="text-start">
+            <span class="service-accent-badge service-badge-journal">Peer Review Readiness</span>
+            <h3 class="font-serif mb-3 text-main">Journal Article Editing</h3>
+            <p class="lead-text mb-4" style="font-size: 1.05rem;">
               Refining manuscripts to meet high impact factor journal standards, adjusting argument logic and publication readability.
             </p>
-            <a href="contact.html?service=journal" class="btn-premium btn-premium-primary justify-content-center">Book This Service</a>
+            <ul class="premium-check-list mb-4 text-start">
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Concise terminology adjust and sentence compression</div>
+              </li>
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Aim and scope target compliance validation</div>
+              </li>
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Response letters review to peer feedback</div>
+              </li>
+            </ul>
+            <a href="contact.html?service=journal" class="btn-premium btn-premium-primary">Book Journal Service <i class="bi bi-chevron-right"></i></a>
           </div>
         </div>
+        <div class="col-lg-6">
+          <img src="assets/images/service-journal.png" alt="Journal Article Editing" class="img-fluid rounded shadow-sm w-100" style="object-fit: cover; max-height: 380px; border: 1px solid var(--border-color);">
+        </div>
+      </div>
 
-        <!-- Service Card 3 -->
-        <div class="card-item" id="proofreading">
-          <div class="premium-card">
-            <div class="card-icon-box">
-              <i class="bi bi-pencil-square"></i>
-            </div>
-            <div class="card-title-container">
-              <h3>Research Paper Proofreading</h3>
-            </div>
-            <p class="text-muted text-start mb-4 flex-grow-1" style="font-size: 0.95rem;">
+      <!-- Service 3: Research Paper Proofreading -->
+      <div class="row align-items-center g-5 service-details-row scroll-reveal" id="proofreading">
+        <div class="col-lg-6">
+          <div class="text-start">
+            <span class="service-accent-badge service-badge-proof">Meticulous Polish</span>
+            <h3 class="font-serif mb-3 text-main">Research Paper Proofreading</h3>
+            <p class="lead-text mb-4" style="font-size: 1.05rem;">
               Correcting grammar, syntax, flow mistakes, typos, and reference styles. For publication-ready texts.
             </p>
-            <a href="contact.html?service=proofreading" class="btn-premium btn-premium-primary justify-content-center">Book This Service</a>
+            <ul class="premium-check-list mb-4 text-start">
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Grammar, spelling, and punctuation check</div>
+              </li>
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Sentence structure and verb-agreement audit</div>
+              </li>
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Final proofread before print submission</div>
+              </li>
+            </ul>
+            <a href="contact.html?service=proofreading" class="btn-premium btn-premium-primary">Book Proofreading <i class="bi bi-chevron-right"></i></a>
           </div>
         </div>
+        <div class="col-lg-6">
+          <img src="assets/images/service-proofreading.png" alt="Research Paper Proofreading" class="img-fluid rounded shadow-sm w-100" style="object-fit: cover; max-height: 380px; border: 1px solid var(--border-color);">
+        </div>
+      </div>
 
-        <!-- Service Card 4 -->
-        <div class="card-item" id="grant">
-          <div class="premium-card">
-            <div class="card-icon-box">
-              <i class="bi bi-bank"></i>
-            </div>
-            <div class="card-title-container">
-              <h3>Grant Proposal Review</h3>
-            </div>
-            <p class="text-muted text-start mb-4 flex-grow-1" style="font-size: 0.95rem;">
+      <!-- Service 4: Grant Proposal Review -->
+      <div class="row align-items-center g-5 service-details-row scroll-reveal" id="grant">
+        <div class="col-lg-6 order-lg-last">
+          <div class="text-start">
+            <span class="service-accent-badge service-badge-grant">Funding Audits</span>
+            <h3 class="font-serif mb-3 text-main">Grant Proposal Review</h3>
+            <p class="lead-text mb-4" style="font-size: 1.05rem;">
               Enhancing narrative tone, alignment with specific funding bodies, and clarity of impact parameters.
             </p>
-            <a href="contact.html?service=grant" class="btn-premium btn-premium-primary justify-content-center">Book This Service</a>
+            <ul class="premium-check-list mb-4 text-start">
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Funding agency narrative framework formatting</div>
+              </li>
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Clear presentation of research significance indicators</div>
+              </li>
+              <li class="check-list-item">
+                <span class="check-icon-wrapper"><i class="bi bi-check-circle-fill"></i></span>
+                <div class="check-list-text">Budget rationale and timeline alignment review</div>
+              </li>
+            </ul>
+            <a href="contact.html?service=grant" class="btn-premium btn-premium-primary">Book Grant Review <i class="bi bi-chevron-right"></i></a>
           </div>
         </div>
+        <div class="col-lg-6">
+          <img src="assets/images/service-grant.png" alt="Grant Proposal Review" class="img-fluid rounded shadow-sm w-100" style="object-fit: cover; max-height: 380px; border: 1px solid var(--border-color);">
+        </div>
+      </div>
 
-        <!-- Service Card 5 -->
+    </div>
+  </section>
+
+  <!-- Auxiliary Services Grid Section -->
+  <section class="py-5 bg-light-custom" style="background-color: var(--secondary-bg);">
+    <div class="container py-5">
+      <div class="text-center mb-5 scroll-reveal">
+        <span class="section-subtitle">Additional Support</span>
+        <h2 class="section-title">Specialist Editorial Add-ons</h2>
+        <p class="lead-text mx-auto" style="max-width: 600px;">
+          Complementary services to ensure complete stylistic integrity and field-specific mastery.
+        </p>
+      </div>
+
+      <div class="card-grid-container grid-3-col-desktop scroll-reveal">
+        
+        <!-- Aux Card 1 -->
         <div class="card-item">
-          <div class="premium-card">
+          <div class="premium-card" style="background-color: var(--card-bg);">
             <div class="card-icon-box">
               <i class="bi bi-type"></i>
             </div>
@@ -174,41 +260,41 @@
               <h3>Academic Formatting</h3>
             </div>
             <p class="text-muted text-start mb-4 flex-grow-1" style="font-size: 0.95rem;">
-              Aligning reference layouts, bibliography entries, index elements, and margin specs to APA, Harvard, Chicago, or IEEE rules.
+              Aligning reference layouts, bibliography entries, and margin specs to APA, Harvard, Chicago, or IEEE rules.
             </p>
-            <a href="contact.html?service=formatting" class="btn-premium btn-premium-primary justify-content-center">Book This Service</a>
+            <a href="contact.html?service=formatting" class="btn-premium btn-premium-secondary justify-content-center w-100">Add Formatting</a>
           </div>
         </div>
 
-        <!-- Service Card 6 -->
+        <!-- Aux Card 2 -->
         <div class="card-item" id="matching">
-          <div class="premium-card">
+          <div class="premium-card" style="background-color: var(--card-bg);">
             <div class="card-icon-box">
               <i class="bi bi-person-workspace"></i>
             </div>
             <div class="card-title-container">
-              <h3>Subject Specialist Matching</h3>
+              <h3>Specialist Matching</h3>
             </div>
             <p class="text-muted text-start mb-4 flex-grow-1" style="font-size: 0.95rem;">
               Connecting your document with an editor whose PhD research lies within your exact discipline.
             </p>
-            <a href="contact.html?service=matching" class="btn-premium btn-premium-primary justify-content-center">Book This Service</a>
+            <a href="contact.html?service=matching" class="btn-premium btn-premium-secondary justify-content-center w-100">Request Match</a>
           </div>
         </div>
 
-        <!-- Service Card 7 (Odd centered card in tablet view) -->
+        <!-- Aux Card 3 -->
         <div class="card-item">
-          <div class="premium-card">
+          <div class="premium-card" style="background-color: var(--card-bg);">
             <div class="card-icon-box">
               <i class="bi bi-file-earmark-arrow-up"></i>
             </div>
             <div class="card-title-container">
-              <h3>Publication Preparation Support</h3>
+              <h3>Publication Prep Support</h3>
             </div>
             <p class="text-muted text-start mb-4 flex-grow-1" style="font-size: 0.95rem;">
-              Comprehensive cover letter construction, journal suggestions list, and editing response letters to peer review comments.
+              Cover letter construction, journal suggestion lists, and editing response letters to peer review comments.
             </p>
-            <a href="contact.html?service=publication" class="btn-premium btn-premium-primary justify-content-center">Book This Service</a>
+            <a href="contact.html?service=publication" class="btn-premium btn-premium-secondary justify-content-center w-100">Add Prep Support</a>
           </div>
         </div>
 
@@ -249,8 +335,59 @@
             <a href="about.html" class="btn-premium btn-premium-outline">Learn About Our Editors</a>
           </div>
         </div>
-        <div class="col-lg-6 scroll-reveal revealed">
-          <img src="assets/images/editing-process.png" alt="Rigorous Editorial Process" class="img-fluid rounded shadow-sm w-100" style="object-fit: cover; min-height: 400px; border: 1px solid var(--border-color);">
+        <div class="col-lg-6 scroll-reveal">
+          <div class="p-4 border rounded shadow-sm" style="background-color: var(--card-bg); border-color: var(--border-color);">
+            <span class="section-subtitle mb-3 d-block text-start">Interactive Flow Visualizer</span>
+            <h4 class="font-serif mb-4 text-main text-start" style="font-size: 1.25rem;">Editorial Audit Dashboard</h4>
+            
+            <div class="process-visual-container">
+              <!-- Step 1 -->
+              <div class="d-flex align-items-start mb-4">
+                <div class="process-step-num active-step" style="width: 40px; height: 40px; border-radius: 50%; background-color: rgba(37, 99, 235, 0.1); color: var(--accent-blue); display: flex; align-items: center; justify-content: center; font-weight: bold; margin-right: 15px; flex-shrink: 0; border: 1.5px solid var(--accent-blue);">1</div>
+                <div class="text-start flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h5 class="m-0 text-main" style="font-family: var(--font-sans); font-size: 0.95rem;">Structural Analysis</h5>
+                    <span class="badge text-success bg-success-subtle" style="font-size: 0.75rem; background-color: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2);">Passed</span>
+                  </div>
+                  <p class="small text-muted mb-2 text-start">Logical flow, hypothesis cohesion, and transition audits complete.</p>
+                  <div class="progress" style="height: 6px; background-color: var(--secondary-bg);">
+                    <div class="progress-bar bg-success" style="width: 100%; border-radius: 3px;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="d-flex align-items-start mb-4">
+                <div class="process-step-num active-step" style="width: 40px; height: 40px; border-radius: 50%; background-color: rgba(20, 184, 166, 0.1); color: var(--accent-teal); display: flex; align-items: center; justify-content: center; font-weight: bold; margin-right: 15px; flex-shrink: 0; border: 1.5px solid var(--accent-teal);">2</div>
+                <div class="text-start flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h5 class="m-0 text-main" style="font-family: var(--font-sans); font-size: 0.95rem;">Stylistic Refinement</h5>
+                    <span class="badge text-warning bg-warning-subtle" style="font-size: 0.75rem; background-color: rgba(245, 158, 11, 0.1); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.2);">Editing Draft...</span>
+                  </div>
+                  <p class="small text-muted mb-2 text-start">Translating verbose structures into direct, high-impact terminology.</p>
+                  <div class="p-3 rounded mb-2 border text-muted small text-start" style="background-color: var(--secondary-bg); font-family: monospace; font-size: 0.8rem; line-height: 1.4;">
+                    <span class="text-danger text-decoration-line-through">We did statistical math on the numbers...</span><br>
+                    <span class="text-success"><i class="bi bi-chevron-right"></i> ...executed rigorous regressions...</span>
+                  </div>
+                  <div class="progress" style="height: 6px; background-color: var(--secondary-bg);">
+                    <div class="progress-bar bg-warning progress-bar-striped progress-bar-animated" style="width: 65%; border-radius: 3px; background-color: #f59e0b !important;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="d-flex align-items-start">
+                <div class="process-step-num" style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--secondary-bg); color: var(--text-muted); display: flex; align-items: center; justify-content: center; font-weight: bold; margin-right: 15px; flex-shrink: 0; border: 1.5px solid var(--border-color);">3</div>
+                <div class="text-start flex-grow-1">
+                  <h5 class="mb-1 text-main text-start" style="font-family: var(--font-sans); font-size: 0.95rem;">Final Polish &amp; Certification</h5>
+                  <p class="small text-muted mb-2 text-start">APA/IEEE layout compliance checks and final publication certificate signature.</p>
+                  <div class="progress" style="height: 6px; background-color: var(--secondary-bg);">
+                    <div class="progress-bar bg-secondary" style="width: 0%; border-radius: 3px;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -312,7 +449,7 @@
         <div class="col-lg-4 text-start">
           <a class="footer-logo text-decoration-none" href="index.html">
             <svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6zm-1 5h2v4h-2v-4zm0-3h2v2h-2V8z"/>
+              <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/>
             </svg>
             <span>Editora</span>
           </a>
