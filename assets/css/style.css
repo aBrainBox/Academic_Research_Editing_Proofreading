@@ -1814,6 +1814,7 @@ html[dir="rtl"] .case-diff-refined {
   border-radius: 3px;
   outline: none;
   -webkit-appearance: none;
+  appearance: none;
 }
 .range-slider-custom::-webkit-slider-thumb {
   -webkit-appearance: none;
